@@ -20,14 +20,14 @@ abstract = "die 1. Seite soll die unten angegebenen 3 Sections haben, die Titel 
 card_image = "kitty.jpg"
 
 # Names are optional, team size is sufficient
-team = ["Member 1", "Member 2"]
+team = ["Maximilian", "Hiep" , "Jana" , "Bipendra"]
 # this can be just one or a list as with team:
-supervisor = "Supervisor"
+supervisor = "Prof. Dr. Sebastian Knorr"
 draft = false
 
 
 # e.g. github
-source_link = ""
+source_link = "https://github.com/VR-Telepresence"
 # link to a demo site / where your project is available.
 # it's ok if it's temporary / just for the showtime, 
 # just send a pr when you take the demo site down.
@@ -84,6 +84,9 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla facilisis neque i
 
 
 {{<gallery>}}
+{{<team-member image="cat.jpg" name="team member cat">}}
+{{<team-member image="cat.jpg" name="team member cat">}}
+{{<team-member image="cat.jpg" name="team member cat">}}
 {{<team-member image="cat.jpg" name="team member cat">}}
 {{</gallery>}}
 
